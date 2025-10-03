@@ -1,0 +1,59 @@
+/* Write your CSS here */
+.bgContainer {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/random-no-generator-bg.png');
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.cardContainer {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  height: 320px;
+  width: 280px;
+  justify-content: center;
+  padding: 10px;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  border-radius: 10px;
+}
+@media screen and (min-width: 768px) {
+  .cardContainer {
+    height: 400px;
+    width: 350px;
+  }
+}
+.heading {
+  color: #0b69ff;
+  font-family: Roboto;
+  font-size: 24px;
+  margin: 2px;
+}
+.para {
+  color: #333333;
+  font-size: 15px;
+  font-family: Roboto;
+}
+.btn {
+  font-family: 'Roboto';
+  font-size: 12px;
+  color: #ffffff;
+  background-color: #0b69ff;
+  border-radius: 10px;
+  padding: 10px;
+  border-width: 0px;
+  cursor: pointer;
+  outline: none;
+  width: 100px;
+}
+.num {
+  font-size: 54px;
+  color: #0b69ff;
+  font-family: 'Roboto';
+  margin: 10px;
+  font-weight: bold;
+}
