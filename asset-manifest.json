@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/RandomNumberGenerator-ReactJs/static/css/main.cabe7933.chunk.css",
+    "main.js": "/RandomNumberGenerator-ReactJs/static/js/main.5d2ad080.chunk.js",
+    "main.js.map": "/RandomNumberGenerator-ReactJs/static/js/main.5d2ad080.chunk.js.map",
+    "runtime-main.js": "/RandomNumberGenerator-ReactJs/static/js/runtime-main.9df1da47.js",
+    "runtime-main.js.map": "/RandomNumberGenerator-ReactJs/static/js/runtime-main.9df1da47.js.map",
+    "static/js/2.fbdc611d.chunk.js": "/RandomNumberGenerator-ReactJs/static/js/2.fbdc611d.chunk.js",
+    "static/js/2.fbdc611d.chunk.js.map": "/RandomNumberGenerator-ReactJs/static/js/2.fbdc611d.chunk.js.map",
+    "index.html": "/RandomNumberGenerator-ReactJs/index.html",
+    "static/css/main.cabe7933.chunk.css.map": "/RandomNumberGenerator-ReactJs/static/css/main.cabe7933.chunk.css.map",
+    "static/js/2.fbdc611d.chunk.js.LICENSE.txt": "/RandomNumberGenerator-ReactJs/static/js/2.fbdc611d.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.9df1da47.js",
+    "static/js/2.fbdc611d.chunk.js",
+    "static/css/main.cabe7933.chunk.css",
+    "static/js/main.5d2ad080.chunk.js"
+  ]
+}
